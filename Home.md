@@ -1,6 +1,6 @@
 ## API REST con Spring Boot + Kotlin
 
-¡Bienvenido a tu misión en HotelTech Startups!
+¡Bienvenido a tu misión en este curso!
 
 Eres un desarrollador en una startup que busca transformar la industria hotelera con una plataforma digital innovadora. Tu objetivo: construir una API REST robusta, segura y escalable que gestione desde la disponibilidad de habitaciones hasta el ecommerce de amenities, todo con un toque lúdico (¡sí, integraremos Pokémon para aprender patrones clave!).
 
