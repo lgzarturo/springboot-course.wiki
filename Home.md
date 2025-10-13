@@ -30,11 +30,11 @@ Este wiki está organizado para onboarding rápido, profundidad técnica, buenas
 
 ### ¿Qué lograrás al terminar?
 
-✅ API REST profesional con capas claras (Controller, Service, Repository) y enfoque de dominio.
-✅ Sistema hotelero completo: Gestión de habitaciones, reservas, usuarios y ecommerce de amenities.
-✅ Seguridad robusta con JWT y roles definidos.
-✅ Documentación interactiva con Swagger para equipos internos y externos.
-✅ Código listo para producción: Tests, manejo de errores y optimización de rendimiento.
+* ✅ API REST profesional con capas claras (Controller, Service, Repository) y enfoque de dominio.
+* ✅ Sistema hotelero completo: Gestión de habitaciones, reservas, usuarios y ecommerce de amenities.
+* ✅ Seguridad robusta con JWT y roles definidos.
+* ✅ Documentación interactiva con Swagger para equipos internos y externos.
+* ✅ Código listo para producción: Tests, manejo de errores y optimización de rendimiento.
 
 ### ¿Por qué este curso es distinto?
 
