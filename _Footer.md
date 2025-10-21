@@ -3,7 +3,7 @@
 © 2025 Spring Boot Course - API REST real  
 Desarrollado por [lgzarturo](https://github.com/lgzarturo)  
 
-[Licencia MIT](https://opensource.org/licenses/MIT) | [Términos de Uso](#) | [Política de Privacidad](#)
+[Licencia Creative Commons Attribution 4.0 International (CC BY 4.0)](https://github.com/lgzarturo/springboot-course/blob/main/LICENSE) | [Términos de Uso](#) | [Política de Privacidad](#)
 
 ---
 
@@ -18,4 +18,7 @@ Desarrollado por [lgzarturo](https://github.com/lgzarturo)
 
 ---
 
-¿Tienes sugerencias o quieres reportar un error? [Envíanos tu feedback](#)
+¿Tienes sugerencias o quieres reportar un error? 
+
+- [Envíanos tu feedback](https://github.com/lgzarturo/springboot-course/discussions)
+- [Reporta cualquier incidencia, bug o sugerencia](https://github.com/lgzarturo/springboot-course/issues)
