@@ -14,10 +14,6 @@ Desarrollado por [lgzarturo](https://github.com/lgzarturo)
 
 ---
 
-¿Quieres recibir actualizaciones? [Suscríbete a nuestro newsletter](#)  
-
----
-
 ¿Tienes sugerencias o quieres reportar un error? 
 
 - [Envíanos tu feedback](https://github.com/lgzarturo/springboot-course/discussions)
