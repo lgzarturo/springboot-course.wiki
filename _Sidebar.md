@@ -1,6 +1,7 @@
 ## Navegación Rápida
 
 - [Inicio](https://github.com/lgzarturo/springboot-course/wiki)
+- [Calendario de liberaciones](https://github.com/lgzarturo/springboot-course/wiki/Calendario-de-trabajo-para-milestones)
 - [Arquitectura](https://github.com/lgzarturo/springboot-course/wiki/1.-Arquitectura)
 - [Guía de Desarrollo](https://github.com/lgzarturo/springboot-course/wiki/2.-Gu%C3%ADa-de-desarrollo)
 - [Roadmap del Curso](https://github.com/lgzarturo/springboot-course/wiki/3.-Roadmap-del-curso)
