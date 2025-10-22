@@ -20,7 +20,7 @@
 
 ### Notas importantes:
 
-- La semana 1 ya fue completada con la versión 0.0.1.
+- La semana 1 ya fue completada con la [versión 0.0.1](https://github.com/lgzarturo/springboot-course/releases/tag/v0.0.1).
 - El calendario continúa con trabajo solo sábados y domingos.
 - Las fechas de liberación son los domingos al final de cada fin de semana de trabajo.
 - Se mantiene la distribución equilibrada para un avance constante.
