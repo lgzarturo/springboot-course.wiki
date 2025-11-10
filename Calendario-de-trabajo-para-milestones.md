@@ -2,9 +2,9 @@
 
 | Semana | Fechas (Sábado y Domingo) | Actividades principales (según milestone) | Fecha de liberación (domingo) | Versión Milestone |
 |--------|---------------------------|-------------------------------------------|------------------------------|-------------------|
-| 1      | 18-19 Oct 2025            | Milestone 0: Inicio y versión base        | 19 Oct 2025                  | 0.0.1             |
-| 2      | 25-26 Oct 2025            | Milestone 1: Fundamentos de persistencia y configuración básica (inicio) | 26 Oct 2025                  | 0.0.2             |
-| 3      | 1-2 Nov 2025              | Milestone 1: Continuación y cierre (persistencia, perfiles, Gradle, Sentry, casos de uso) | 2 Nov 2025                   | 0.0.2             |
+| 1✅    | 18-19 Oct 2025            | Milestone 0: Inicio y versión base        | 19 Oct 2025                  | 0.0.1             |
+| 2✅    | 25-26 Oct 2025            | Milestone 1: Fundamentos de persistencia y configuración básica (inicio) | 26 Oct 2025                  | 0.0.2             |
+| 3✅    | 1-2 Nov 2025              | Milestone 1: Continuación y cierre (persistencia, perfiles, Gradle, Sentry, casos de uso) | 2 Nov 2025                   | 0.0.2             |
 | 4      | 8-9 Nov 2025              | Milestone 2: Validación con Jakarta Validation, manejo global de errores | 9 Nov 2025                   | 0.0.3             |
 | 5      | 15-16 Nov 2025            | Milestone 2: Seguridad básica con Spring Security y JWT, roles, protección endpoints | 16 Nov 2025                  | 0.0.3             |
 | 6      | 22-23 Nov 2025            | Milestone 3: Pruebas unitarias e integración, Testcontainers | 23 Nov 2025                  | 0.0.4             |
